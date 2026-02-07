@@ -189,3 +189,4 @@ Key parameters can be modified in the configuration dictionaries within `train.p
 ## License
 
 This project is provided for educational and research purposes.
+# Handwriting-Recognition-using-Deep-Learning
